@@ -1,0 +1,134 @@
+@font-face {
+  font-family: milkyway; /* set name */
+  src: url(/assets/MilkywayDEMO.ttf); /* url of the font */
+}
+
+.links {
+    display: block;
+    list-style-type: none;
+}
+
+.imgsl {
+    scale: 0.7;
+}
+
+p.cd {
+        font-size: 3em;
+}
+
+p.ct {
+    font-size: 2em;
+}
+
+p.muted {
+    font-size: 2em;
+    color: #888;
+}
+
+.music {
+    position: absolute;
+    width: fit-content;
+    height: fit-content;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 8px;
+    padding: 8px;
+    font-family: milkyway;
+    background-color: #fff;
+    z-index: 99;
+}
+
+.music-img {
+    border-radius: 8px;
+}
+
+.music-small {
+    font-size: 0.8em;
+    color:#999;
+}
+
+.hidden {
+    display: none;
+}
+
+.webpersonal {
+    width: 800px;
+    height: 400px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.webpersonal-img {
+    top: 50%;
+    left: 50%;
+    border-radius: 8px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+
+}
+
+.fire-img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    scale: 0.5;
+    transform: translate(-50%, -50%);
+}
+
+.background {
+    position: absolute;
+    z-index: -10;
+    top: 0;
+    left: 0;
+}
+
+.background img {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    scale: 1.2;
+}
+
+.background :nth-child(1) {
+    rotate: 0deg;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.background :nth-child(2) {
+    rotate: 180deg;
+    left: 60%;
+    position: absolute;
+    transform: translateY(-106%);
+}
+
+.webdesign {
+    position: absolute;
+    width: 300px;
+    height: 150px;
+    cursor: pointer;
+}
+
+ul :nth-child(1) {
+    position: absolute;
+    font-size: 1.3em;
+    left: 10%;
+}
+
+ul :nth-child(2) {
+    position: absolute;
+    top: 20%;
+    left: 47%;
+    z-index: 10;
+    width: fit-content;
+}
+
+.fnaf {
+    width: 100vw;
+    height: 100vh;
+    
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
