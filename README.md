@@ -21,6 +21,8 @@ I know I know, the website is missing skulls.
 
 I have used a variety of memes and assets on this website. They belong to their original creators.
 
+I included a font, [MilkyWay (DEMO)](https://ragamkatastudio.com/) by Ragam Kata Studio
+
 ### No LICENSE
 
 Feel free to copy, edit, git clone and rm -rf, change images or contribute to this repo. You're free.
